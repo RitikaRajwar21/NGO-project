@@ -1,6 +1,4 @@
-/* -------------------------
-   Global Styles
---------------------------*/
+
 body {
   margin: 0;
   padding: 0;
@@ -24,9 +22,6 @@ body::before {
   z-index: -1;
 }
 
-/* -------------------------
-   Navigation
---------------------------*/
 nav {
   display: flex;
   justify-content: space-between;
@@ -64,9 +59,6 @@ nav ul li a:hover {
   color: #00ffc6;
 }
 
-/* -------------------------
-   Sections
---------------------------*/
 section {
   padding: 60px 10%;
   margin: 40px auto;
@@ -124,9 +116,6 @@ section {
   border-radius: 10px;
 }
 
-/* -------------------------
-   Volunteer Section
---------------------------*/
 .volunteer-section {
   display: flex;
   justify-content: center;
@@ -168,9 +157,6 @@ section {
   opacity: 0.9;
 }
 
-/* -------------------------
-   Footer
---------------------------*/
 footer {
   background: rgba(0, 0, 0, 0.8);
   text-align: center;
@@ -191,11 +177,6 @@ footer {
   transform: scale(1.2);
 }
 
-/* -------------------------
-   Responsive Design
---------------------------*/
-
-/* Tablet View */
 @media (max-width: 992px) {
   nav {
     flex-direction: column;
@@ -223,7 +204,6 @@ footer {
   }
 }
 
-/* Mobile View */
 @media (max-width: 600px) {
   body {
     font-size: 1rem;
@@ -255,3 +235,4 @@ footer {
     padding: 10px;
   }
 }
+
